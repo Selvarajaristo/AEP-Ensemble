@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_tmp/
+.env
+credentials/
+secrets/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+outputs/research/*
+!outputs/research/.gitkeep
+outputs/software_validation/*
+!outputs/software_validation/.gitkeep

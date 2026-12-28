@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": {
+    "rv1_excluded": true,
+    "rv2_excluded": true,
+    "target_excluded": true,
+    "timestamp_excluded": true,
+    "target_is_exact_future_horizon": true,
+    "train_before_validation": true,
+    "validation_before_calibration": true,
+    "calibration_before_test": true,
+    "no_future_named_features": true
+  },
+  "raw_sha256": "2820bf712ad0275cb18b85a05250926100d8e65ebb9f4d2d016ca91ea152a25d",
+  "config_sha256": "ce5c501ddcd9930a813777a98ad2c59059e9fb67f885eaf8c2cfefd5f280b5f4",
+  "pipeline_sha256": "90ca2b069f729fe25bb171b5eff54cc381213a9709b395843d578a4f38636688",
+  "feature_count": 43,
+  "test_rows": 2940,
+  "test_used_for_selection": false
+}

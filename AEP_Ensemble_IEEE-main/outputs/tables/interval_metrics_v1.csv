@@ -1,0 +1,4 @@
+method,coverage,mean_width,interval_score
+HistGradientBoosting+SplitConformal,0.8792517006802721,115.45821445614084,314.1184669255775
+WeightedEnsemble+SplitConformal,0.8581632653061224,119.6281613767892,311.17455012115767
+WeightedEnsemble+DisagreementScaledConformal,0.9465986394557823,225.37698642110843,284.59611500196314
